@@ -7,3 +7,9 @@
 Reusable AI animation formula: character sheet + verbatim identity anchors,
 shot template, seed/reference/last-frame continuity, dialogue-first sound
 with lip-sync, and QC/export — in 5 blocks plus a troubleshooting FIX line.
+
+## Run
+
+`python3 main.py` writes the 997-character formula to `/output/entry.txt`.
+Original character Kiko: hex-locked palette, fixed seed, IP-Adapter/LoRA
+references, last-frame chaining, one voice profile at -14 LUFS.
